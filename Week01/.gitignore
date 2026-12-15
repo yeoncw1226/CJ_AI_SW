@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# API Keys
+.env
+.env.*
+secrets.json
+
+# Model weights
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+
+# Datasets
+data/
+datasets/
+
+# VSCode
+.vscode/
