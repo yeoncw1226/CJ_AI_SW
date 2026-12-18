@@ -1,0 +1,15 @@
+[project]
+name = "conflict-demo"
+version = "0.1.0"
+requires-python = ">=3.12,<3.16"
+dependencies = [
+"requests == 2.24.0",
+"urllib3 == 1.25.11"
+]   
+[dependency-groups ]
+dev = ["pytest>=8,<9"]
+
+[tool.uv.workspace]
+members = [
+    "poetry-demo/uv-demo",
+]
